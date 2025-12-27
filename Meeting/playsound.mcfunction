@@ -1,0 +1,1 @@
+playsound block.bell.hit @a 95 65 7

@@ -1,0 +1,1 @@
+execute as @e[tag=Scores] if score @s voted >= @s PlayerCount run scoreboard players add @s MeetingTime 200
