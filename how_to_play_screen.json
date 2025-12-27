@@ -1,0 +1,1374 @@
+{
+  "namespace": "how_to_play",
+
+  "how_to_play_screen@how_to_play_common.screen_base": {
+    "$selector_stack_panel": "how_to_play.selector_stack_panel",
+    "$section_content_panels": "how_to_play.section_content_panels",
+    "$header_safezone_control": "common_store.store_top_bar_filler",
+    "$header_bar_control": "common_store.store_top_bar",
+    "$is_full_screen_layout": true,
+    "$fill_alpha": 1.0
+  },
+  "selector_stack_panel": {
+    "$default_selector_toggle_index": 2,
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "orientation": "vertical",
+    "type": "stack_panel",
+    "controls": [
+      {
+        "how_to_play_selector_pane": {
+          "type": "stack_panel",
+          "controls": [
+            {
+              "padding_0": {
+                "size": [ 0, 6 ],
+                "type": "panel"
+              }
+            },
+            { 
+              "versioni_category@how_to_play_common.topic_category": { 
+                "$category": "version" 
+              } 
+            },
+            { 
+              "systemhelp_category@how_to_play_common.topic_category": { 
+                "$category": "systemhelp" 
+              } 
+            },
+            {
+              "resourcehelp_button@how_to_play.resourcehelp_button": {
+                "$toggle_group_forced_index": 3
+              }
+            },
+            { 
+              "overview_category@how_to_play_common.topic_category": { 
+                "$category": "overview" 
+              } 
+            },
+            {
+              "werewolf_button@how_to_play.werewolf_button": {
+                "$toggle_group_forced_index": 4
+              }
+            },
+            {
+              "gameoftag_button@how_to_play.gameoftag_button": {
+                "$toggle_group_forced_index": 5
+              }
+            },
+            { 
+              "crewmate_category@how_to_play_common.topic_category": { 
+                "$category": "crewmate" 
+              } 
+            },
+            {
+              "bakery_button@how_to_play.bakery_button": {
+                "$toggle_group_forced_index": 6
+              }
+            },
+            {
+              "cleaner_button@how_to_play.cleaner_button": {
+                "$toggle_group_forced_index": 7
+              }
+            },
+            {
+              "fortuneteller_button@how_to_play.fortuneteller_button": {
+                "$toggle_group_forced_index": 8
+              }
+            },
+            {
+              "generalstore_button@how_to_play.generalstore_button": {
+                "$toggle_group_forced_index": 9
+              }
+            },
+            {
+              "hypnotist_button@how_to_play.hypnotist_button": {
+                "$toggle_group_forced_index": 10
+              }
+            },
+            {
+              "knight_button@how_to_play.knight_button": {
+                "$toggle_group_forced_index": 11
+              }
+            },
+            {
+              "miner_button@how_to_play.miner_button": {
+                "$toggle_group_forced_index": 12
+              }
+            },
+            {
+              "partowners_button@how_to_play.partowners_button": {
+                "$toggle_group_forced_index": 13
+              }
+            },
+            {
+              "sheriff_button@how_to_play.sheriff_button": {
+                "$toggle_group_forced_index": 14
+              }
+            },
+            {
+              "spiritist_button@how_to_play.spiritist_button": {
+                "$toggle_group_forced_index": 15
+              }
+            },
+            { 
+              "impostor_category@how_to_play_common.topic_category": { 
+                "$category": "impostor" 
+              } 
+            },
+            {
+              "assassin_button@how_to_play.assassin_button": {
+                "$toggle_group_forced_index": 16
+              }
+            },
+            {
+              "impostor_button@how_to_play.impostor_button": {
+                "$toggle_group_forced_index": 17
+              }
+            },
+            {
+              "killerclown_button@how_to_play.killerclown_button": {
+                "$toggle_group_forced_index": 18
+              }
+            },
+            {
+              "madmate_button@how_to_play.madmate_button": {
+                "$toggle_group_forced_index": 19
+              }
+            },
+            {
+              "religiousfanatic_button@how_to_play.religiousfanatic_button": {
+                "$toggle_group_forced_index": 20
+              }
+            },
+            {
+              "selfbomber_button@how_to_play.selfbomber_button": {
+                "$toggle_group_forced_index": 21
+              }
+            },
+            {
+              "selfdestroyer_button@how_to_play.selfdestroyer_button": {
+                "$toggle_group_forced_index": 22
+              }
+            },
+            {
+              "zombie_button@how_to_play.zombie_button": {
+                "$toggle_group_forced_index": 23
+              }
+            },
+            { 
+              "thethird_category@how_to_play_common.topic_category": { 
+                "$category": "thethird" 
+              } 
+            },
+            {
+              "cupid_button@how_to_play.cupid_button": {
+                "$toggle_group_forced_index": 24
+              }
+            },
+            {
+              "deliveryperson_button@how_to_play.deliveryperson_button": {
+                "$toggle_group_forced_index": 25
+              }
+            },
+            {
+              "jackal_button@how_to_play.jackal_button": {
+                "$toggle_group_forced_index": 27
+              }
+            },
+            {
+              "suicideseeker_button@how_to_play.suicideseeker_button": {
+                "$toggle_group_forced_index": 28
+              }
+            },
+            {
+              "theblind_button@how_to_play.theblind_button": {
+                "$toggle_group_forced_index": 29
+              }
+            },
+            {
+              "tuna_button@how_to_play.tuna_button": {
+                "$toggle_group_forced_index": 30
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "section_content_panels": {
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [ 2, 0 ],
+    "size": [ "100% - 5px", "100%c + 5px" ],
+    "type": "stack_panel",
+    "controls": [
+      {
+        "general_tips_sections": {
+          "type": "stack_panel",
+          "controls": [
+            {
+              "resourcehelp_section@how_to_play.resourcehelp_section": {}
+            },
+            {
+              "werewolf_section@how_to_play.werewolf_section": {}
+            },
+            {
+              "gameoftag_section@how_to_play.gameoftag_section": {}
+            },
+            {
+              "bakery_section@how_to_play.bakery_section": {}
+            },
+            {
+              "cleaner_section@how_to_play.cleaner_section": {}
+            },
+            {
+              "fortuneteller_section@how_to_play.fortuneteller_section": {}
+            },
+            {
+              "generalstore_section@how_to_play.generalstore_section": {}
+            },
+            {
+              "hypnotist_section@how_to_play.hypnotist_section": {}
+            },
+            {
+              "knight_section@how_to_play.knight_section": {}
+            },
+            {
+              "miner_section@how_to_play.miner_section": {}
+            },
+            {
+              "partowners_section@how_to_play.partowners_section": {}
+            },
+            {
+              "sheriff_section@how_to_play.sheriff_section": {}
+            },
+            {
+              "spiritist_section@how_to_play.spiritist_section": {}
+            },
+            {
+              "assassin_section@how_to_play.assassin_section": {}
+            },
+            {
+              "impostor_section@how_to_play.impostor_section": {}
+            },
+            {
+              "killerclown_section@how_to_play.killerclown_section": {}
+            },
+            {
+              "madmate_section@how_to_play.madmate_section": {}
+            },
+            {
+              "religiousfanatic_section@how_to_play.religiousfanatic_section": {}
+            },
+            {
+              "selfbomber_section@how_to_play.selfbomber_section": {}
+            },
+            {
+              "selfdestroyer_section@how_to_play.selfdestroyer_section": {}
+            },
+            {
+              "zombie_section@how_to_play.zombie_section": {}
+            },
+            {
+              "cupid_section@how_to_play.cupid_section": {}
+            },
+            {
+              "deliveryperson_section@how_to_play.deliveryperson_section": {}
+            },
+            {
+              "jackal_section@how_to_play.jackal_section": {}
+            },
+            {
+              "suicideseeker_section@how_to_play.suicideseeker_section": {}
+            },
+            {
+              "theblind_section@how_to_play.theblind_section": {}
+            },
+            {
+              "tuna_section@how_to_play.tuna_section": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "resourcehelp_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "resourcehelp",
+    "$icon": "items/version"
+  },
+  "resourcehelp_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "resourcehelp_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.resourcehelp"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.resourcehelp1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.resourcehelp2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.resourcehelp3"
+        }
+      }
+    ]
+  },
+/*#################################################################*/
+  "werewolf_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "werewolf",
+    "$icon": "items/emerald"
+  },
+  "werewolf_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "werewolf_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.werewolf"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.werewolf1"
+        }
+      },
+      {
+        "padding_0@how_to_play_common.padding": {}
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.werewolf2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.werewolf3"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.werewolf4"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.werewolf5"
+        }
+      }
+    ]
+  },
+/*#################################################################*/
+  "gameoftag_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "gameoftag",
+    "$icon": "ui/beta"
+  },
+  "gameoftag_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "gameoftag_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.gameoftag"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.gameoftag1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.gameoftag2"
+        }
+      }
+    ]
+  },
+/*#################################################################*/
+  "bakery_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "bakery",
+    "$icon": "ui/bread"
+  },
+  "bakery_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "bakery_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.bakery"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.bakery1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.bakery2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.crewmate_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "cleaner_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "cleaner",
+    "$icon": "items/cleanerkill"
+  },
+  "cleaner_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "cleaner_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.cleaner"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.cleaner1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.cleaner2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.crewmate_victorycondition"
+        }
+      }
+    ]
+  },
+/*#################################################################*/
+  "fortuneteller_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "fortuneteller",
+    "$icon": "items/fortunetellerskill"
+  },
+  "fortuneteller_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "fortuneteller_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.fortuneteller"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.fortuneteller1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.fortuneteller2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.crewmate_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "generalstore_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "generalstore",
+    "$icon": "items/generalstore"
+  },
+  "generalstore_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "generalstore_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.generalstore"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.generalstore1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.generalstore2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.generalstore3"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.crewmate_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "hypnotist_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "hypnotist",
+    "$icon": "items/hypnotistskill"
+  },
+  "hypnotist_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "hypnotist_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.hypnotist"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.hypnotist1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.hypnotist2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.hypnotist3"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.crewmate_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "knight_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "knight",
+    "$icon": "items/knightskill"
+  },
+  "knight_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "knight_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.knight"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.knight1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.knight2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.knight3"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.crewmate_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "miner_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "miner",
+    "$icon": "items/emerald"
+  },
+  "miner_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "miner_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.miner"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.miner1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.miner2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.crewmate_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "partowners_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "partowners",
+    "$icon": "ui/null"
+  },
+  "partowners_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "partowners_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.partowners"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.partowners1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.partowners2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.crewmate_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "sheriff_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "sheriff",
+    "$icon": "items/sheriffskill"
+  },
+  "sheriff_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "sheriff_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.sheriff"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.sheriff1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.sheriff2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.crewmate_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "spiritist_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "spiritist",
+    "$icon": "items/fortunetellerskill"
+  },
+  "spiritist_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "spiritist_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.spiritist"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.spiritist1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.spiritist2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.crewmate_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "assassin_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "assassin",
+    "$icon": "items/assassinskill"
+  },
+  "assassin_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "assassin_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.assassin"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.assassin1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.assassin2"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.assassin_cooltime"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.impostor_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "impostor_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "impostor",
+    "$icon": "items/impostorkill"
+  },
+  "impostor_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "impostor_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.impostor"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.impostor1"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.impostor_cooltime"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.impostor_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "killerclown_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "killerclown",
+    "$icon": "items/killerclownskill"
+  },
+  "killerclown_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "killerclown_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.killerclown"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.killerclown1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.killerclown2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.killerclown3"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.killerclown4"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.killerclown5"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.killerclown6"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.killerclown_cooltime"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.impostor_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "madmate_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "madmate",
+    "$icon": "items/old_impostortoken"
+  },
+  "madmate_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "madmate_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.madmate"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.madmate1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.madmate2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.madmate3"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.madmate4"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.impostor_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "religiousfanatic_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "religiousfanatic",
+    "$icon": "items/old_impostortoken"
+  },
+  "religiousfanatic_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "religiousfanatic_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.religiousfanatic"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.religiousfanatic1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.religiousfanatic2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.religiousfanatic3"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.impostor_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "selfbomber_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "selfbomber",
+    "$icon": "items/selfbomberkill"
+  },
+  "selfbomber_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "selfbomber_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.selfbomber"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.selfbomber1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.selfbomber2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.selfbomber3"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.selfbomber_cooltime"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.impostor_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "selfdestroyer_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "selfdestroyer",
+    "$icon": "items/selfdestroyerkill"
+  },
+  "selfdestroyer_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "selfdestroyer_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.selfdestroyer"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.selfdestroyer1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.selfdestroyer2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.selfdestroyer_cooltime"
+        }
+      },
+      {
+        "paragraph_note0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.impostor_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "zombie_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "zombie",
+    "$icon": "items/old_impostortoken"
+  },
+  "zombie_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "zombie_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.zombie"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.zombie1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.zombie2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.impostor_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "cupid_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "cupid",
+    "$icon": "items/cupidskill"
+  },
+  "cupid_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "cupid_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.cupid"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.cupid1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.cupid2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.cupid3"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.cupid_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "deliveryperson_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "deliveryperson",
+    "$icon": "items/deliverypersonkill"
+  },
+  "deliveryperson_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "deliveryperson_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.deliveryperson"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.deliveryperson1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.deliveryperson_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "jackal_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "jackal",
+    "$icon": "items/jackalkill"
+  },
+  "jackal_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "jackal_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.jackal"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.jackal1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.jackal_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "suicideseeker_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "suicideseeker",
+    "$icon": "ui/null"
+  },
+  "suicideseeker_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "suicideseeker_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.suicideseeker"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.suicideseeker1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.suicideseeker2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.suicideseeker_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "theblind_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "theblind",
+    "$icon": "ui/null"
+  },
+  "theblind_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "theblind_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.theblind"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.theblind1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.theblind2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.theblind_victorycondition"
+        }
+      }
+    ]
+  },
+ /*#################################################################*/
+  "tuna_button@how_to_play_common.section_toggle_button": {
+    "$section_topic": "tuna",
+    "$icon": "ui/null"
+  },
+  "tuna_section@how_to_play_common.main_sections": {
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "tuna_button_toggle",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "header_0@how_to_play_common.header": {
+          "$text": "howtoplay.header.tuna"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.tuna1"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.tuna2"
+        }
+      },
+      {
+        "paragraph_0@how_to_play_common.paragraph": {
+          "$text": "howtoplay.text.tuna_victorycondition"
+        }
+      }
+    ]
+  }
+}
